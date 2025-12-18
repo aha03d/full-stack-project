@@ -1,0 +1,120 @@
+/* Wrapper that holds the login form aligned to the right */
+.login-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100vh;
+  background: #f5f5dc;
+  padding: 2rem;
+}
+
+/* Box that contains the login form */
+.login-form-box {
+  width: 380px;
+  background: #dff5e3; 
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo inside the login form */
+.login-form-box img {
+  width: 100px;
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+/* Form heading */
+.div-form h2 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #59a279ff; 
+}
+
+/* Input fields */
+.form-group input {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  background-color: #eefbea; 
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Submit button — GREEN */
+.button {
+  background-color: #59a279ff; 
+  color: white;
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 20px;
+  border: none;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: rgb(114, 201, 152);
+}
+
+/* Validation error text */
+.error {
+  font-size: 0.85rem;
+  color: #c00;
+  margin-bottom: 0.8rem;
+}
+
+/* Server messages like wrong password etc */
+.server-message {
+  text-align: center;
+  color: #444;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* Full-screen background for the modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Container for the modal content */
+.modal-content {
+  position: relative;
+  background: white;
+  border-radius: 10px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  max-width: 400px;
+  width: 100%;
+  overflow: visible;
+}
+
+/* Close button (X) */
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  z-index: 1;
+}
+
+.close-button:hover {
+  color: #000;
+}

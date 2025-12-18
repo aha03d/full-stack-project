@@ -1,0 +1,55 @@
+.orders-container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.order-card {
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.order-title {
+  color: #1483a8;
+  margin-bottom: 1rem;
+}
+
+.order-card p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+}
+
+.order-card a {
+  color: #004b87;
+  text-decoration: underline;
+}
+
+.order-table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+
+.order-table th,
+.order-table td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+.order-table th {
+  font-weight: bold;
+}
+
+.order-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  padding: 1rem;
+  border-radius: 8px;
+}
